@@ -1,0 +1,12 @@
+{
+  "name": "work-tracking",
+  "version": "0.1.0",
+  "description": "Maintain work continuity across sessions. Log work status with /work-log and resume with /work-continue.",
+  "author": {
+    "name": "aliok"
+  },
+  "commands": {
+    "work-log": "./commands/work-log.md",
+    "work-continue": "./commands/work-continue.md"
+  }
+}

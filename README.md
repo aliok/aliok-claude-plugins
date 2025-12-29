@@ -27,6 +27,27 @@ When you have a complex implementation task and want to:
 3. Execute systematically with clear progress tracking
 4. Ensure nothing is forgotten or skipped
 
+### work-tracking
+
+Maintain work continuity across sessions by logging work status and resuming from where you left off.
+
+**Commands:**
+- `/work-log` - Capture current work status (what works, what doesn't, next steps)
+- `/work-continue` - Resume from last logged work session
+
+**Features:**
+- Centralized work logs stored in `~/.claude-work-tracking/`
+- Tracks work across all projects in one place
+- Analyzes git status, commits, and file changes
+- Stores what's working, what's incomplete, and suggested next steps
+- Resume work seamlessly across different sessions
+
+**Use Case:**
+When you're working on a feature (especially with `/plan-execute`) and need to stop mid-work:
+1. Run `/work-log` to capture current status
+2. Later, run `/work-continue` to see where you left off and resume
+3. Works across all projects - never lose track of what you were doing
+
 ## Installation
 
 ### Add the Marketplace
@@ -39,9 +60,10 @@ When you have a complex implementation task and want to:
 
 ```bash
 /plugin install plan-execute@aliok-claude-plugins
+/plugin install work-tracking@aliok-claude-plugins
 ```
 
-## Usage Example
+## Usage Examples
 
 ### plan-execute Plugin
 
@@ -56,6 +78,21 @@ When you have a complex implementation task and want to:
 /execute-plan
 
 # Claude systematically implements each step with TodoWrite tracking
+```
+
+### work-tracking Plugin
+
+```bash
+# While working on a feature, need to stop
+/work-log
+
+# Claude analyzes git status, commits, and changes
+# Saves: what works, what doesn't work yet, next steps
+
+# Later (same project or different project)
+/work-continue
+
+# Claude shows where you left off and asks if you want to continue
 ```
 
 ## Plugin Structure

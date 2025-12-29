@@ -8,6 +8,11 @@
       "name": "plan-execute",
       "source": "./plugins/plan-execute",
       "description": "Two-command planning and execution workflow"
+    },
+    {
+      "name": "work-tracking",
+      "source": "./plugins/work-tracking",
+      "description": "Maintain work continuity across sessions"
     }
   ]
 }
