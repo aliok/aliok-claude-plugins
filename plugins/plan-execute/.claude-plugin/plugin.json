@@ -1,0 +1,10 @@
+{
+  "name": "plan-execute",
+  "version": "0.1.0",
+  "description": "Two-command planning and execution workflow. Create structured plans with /plan, then execute them systematically with /execute-plan.",
+  "author": "aliok",
+  "commands": {
+    "plan": "./commands/plan.md",
+    "execute-plan": "./commands/execute-plan.md"
+  }
+}

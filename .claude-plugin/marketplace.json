@@ -1,0 +1,13 @@
+{
+  "name": "aliok-claude-plugins",
+  "owner": {
+    "name": "aliok"
+  },
+  "plugins": [
+    {
+      "name": "plan-execute",
+      "source": "./plugins/plan-execute",
+      "description": "Two-command planning and execution workflow"
+    }
+  ]
+}
