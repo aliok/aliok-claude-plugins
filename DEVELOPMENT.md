@@ -14,12 +14,13 @@ mkdir -p plugins/new-plugin/commands
   "name": "new-plugin",
   "version": "0.1.0",
   "description": "Description of the plugin",
-  "author": "aliok",
-  "commands": {
-    "command-name": "./commands/command-name.md"
+  "author": {
+    "name": "aliok"
   }
 }
 ```
+
+Note: Commands are auto-discovered from the `commands/` directory. Each `.md` file in the `commands/` directory becomes a slash command (e.g., `command-name.md` becomes `/command-name`).
 
 3. Add to marketplace catalog (`.claude-plugin/marketplace.json`):
 ```json

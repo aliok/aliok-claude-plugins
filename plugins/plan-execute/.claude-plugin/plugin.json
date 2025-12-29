@@ -4,9 +4,5 @@
   "description": "Two-command planning and execution workflow. Create structured plans with /plan, then execute them systematically with /execute-plan.",
   "author": {
     "name": "aliok"
-  },
-  "commands": {
-    "plan": "./commands/plan.md",
-    "execute-plan": "./commands/execute-plan.md"
   }
 }
